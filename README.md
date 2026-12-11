@@ -24,3 +24,19 @@ Website Development Project
 
 ---
 **Created as a project to promote stray animal welfare.**
+
+
+## 📸 Website Screenshots
+
+### Homepage
+![StreetPaws Screenshot](Screenshot%202026-12-11%20200630.png)
+
+### Website Preview
+![StreetPaws Screenshot](Screenshot%202026-12-11%20200644.png)
+
+### Additional Preview
+![StreetPaws Screenshot](Screenshot%202026-12-11%20200657.png)
+
+## 🚧 Project Status
+Under Development
+
